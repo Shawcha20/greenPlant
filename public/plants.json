@@ -1,0 +1,98 @@
+[
+  {
+    "plantId": 1,
+    "plantName": "Snake Plant",
+    "category": "Air Purifier",
+    "price": 18,
+    "rating": 4.8,
+    "availableStock": 10,
+    "careLevel": "Easy",
+    "description": "A hardy plant that purifies indoor air and thrives in low light.",
+    "image": "https://images.pexels.com/photos/5699661/pexels-photo-5699661.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260",
+    "providerName": "UrbanGreen Studio"
+  },
+  {
+    "plantId": 2,
+    "plantName": "Monstera Deliciosa",
+    "category": "Statement Plant",
+    "price": 45,
+    "rating": 4.9,
+    "availableStock": 5,
+    "careLevel": "Medium",
+    "description": "Known for its iconic split leaves, it adds a tropical feel to any room.",
+    "image": "https://images.pexels.com/photos/3682720/pexels-photo-3682720.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260",
+    "providerName": "The Green Leaf"
+  },
+  {
+    "plantId": 3,
+    "plantName": "ZZ Plant",
+    "category": "Low Light",
+    "price": 22,
+    "rating": 4.7,
+    "availableStock": 15,
+    "careLevel": "Easy",
+    "description": "An incredibly durable plant that tolerates drought and low light conditions.",
+    "image": "https://images.pexels.com/photos/4636782/pexels-photo-4636782.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260",
+    "providerName": "UrbanGreen Studio"
+  },
+  {
+    "plantId": 4,
+    "plantName": "Pothos (Devil's Ivy)",
+    "category": "Hanging Plant",
+    "price": 15,
+    "rating": 4.6,
+    "availableStock": 20,
+    "careLevel": "Easy",
+    "description": "A fast-growing vine that's perfect for hanging baskets or high shelves.",
+    "image": "https://images.pexels.com/photos/1147286/pexels-photo-1147286.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260",
+    "providerName": "PlantHaven"
+  },
+  {
+    "plantId": 5,
+    "plantName": "Fiddle Leaf Fig",
+    "category": "Statement Plant",
+    "price": 60,
+    "rating": 4.3,
+    "availableStock": 3,
+    "careLevel": "Difficult",
+    "description": "A popular but finicky tree with large, violin-shaped leaves. Needs bright, consistent light.",
+    "image": "https://images.pexels.com/photos/226579/pexels-photo-226579.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260",
+    "providerName": "The Green Leaf"
+  },
+  {
+    "plantId": 6,
+    "plantName": "Spider Plant",
+    "category": "Air Purifier",
+    "price": 12,
+    "rating": 4.7,
+    "availableStock": 25,
+    "careLevel": "Easy",
+    "description": "A resilient plant known for its arching leaves and ability to produce 'spiderettes'.",
+    "image": "https://images.pexels.com/photos/931177/pexels-photo-931177.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260",
+    "providerName": "PlantHaven"
+  },
+  {
+    "plantId": 7,
+    "plantName": "Peace Lily",
+    "category": "Flowering Plant",
+    "price": 20,
+    "rating": 4.5,
+    "availableStock": 12,
+    "careLevel": "Medium",
+    "description": "Elegant plant with white blooms; thrives in moderate indoor light and helps purify air.",
+    "image": "https://images.pexels.com/photos/104773/pexels-photo-104773.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260",
+    "providerName": "GreenThumb Co."
+  },
+  {
+    "plantId": 8,
+    "plantName": "Rubber Plant (Ficus Elastica)",
+    "category": "Large Foliage",
+    "price": 35,
+    "rating": 4.4,
+    "availableStock": 8,
+    "careLevel": "Medium",
+    "description": "Broad glossy leaves make it a statement indoor tree that’s relatively easy to maintain.",
+    "image": "https://images.pexels.com/photos/114675/pexels-photo-114675.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260",
+    "providerName": "UrbanGreen Studio"
+  }
+]
