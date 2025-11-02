@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import PlantCard from '../../components/PlantCard.jsx';
+import toast from 'react-hot-toast';
 
 export default function TopRatedPlants() {
     const [plants, setPlants] = useState([]);
@@ -8,7 +9,7 @@ export default function TopRatedPlants() {
     fetch('./plants.json')
       .then((res) => res.json())
       .then((data) => setPlants(data))
-      .catch((error) => console.error('Error fetching plant data:', error));
+      .catch((error) => toast.error(error));
   }, []);
    const top = plants
     .slice()

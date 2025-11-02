@@ -6,7 +6,7 @@ const Navbar = () => {
   const { user, logOut } = useAuth();
 
   const handleLogout = () => {
-    logOut().catch((error) => console.error(error));
+    logOut().catch((error) => alert(error));
   };
 
   const navLinks = (

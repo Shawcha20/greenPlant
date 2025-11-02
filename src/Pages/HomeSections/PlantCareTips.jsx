@@ -1,6 +1,7 @@
 import React from "react";
 import { useEffect } from "react";
 import { useState } from "react";
+import toast from "react-hot-toast";
 
 export default function PlantCareTips() {
   const [caretips, setCareTips] = useState([]);
@@ -8,7 +9,7 @@ export default function PlantCareTips() {
     fetch("/plantCaretip.json")
       .then((res) => res.json())
       .then((data) => setCareTips(data))
-      .catch((err) => console.error("Error loading care tips:", err));
+      .catch((err) => toast.error(err));
   }, []);
   return (
     <section className="py-12 bg-base-100">

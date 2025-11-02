@@ -12,7 +12,7 @@ export default function SocialLogin  ()  {
   const handleGoogleSignIn = () => {
     googleSignIn()
       .then(() => navigate(from, { replace: true }))
-      .catch((error) => console.error(error));
+      .catch((error) => alert(error));
   };
 
   return (

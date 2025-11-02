@@ -29,34 +29,34 @@ const AuthProvider = ({ children }) => {
 
   const createUser = (email, password) => {
     setLoading(true);
-    console.log('Creating user with:', email, password);
+    //console.log('Creating user with:', email, password);
      return createUserWithEmailAndPassword(auth, email, password);
 
   };
 
   const signIn = (email, password) => {
     setLoading(true);
-    console.log('Signing in with:', email, password);
+    //console.log('Signing in with:', email, password);
      return signInWithEmailAndPassword(auth, email, password);
 
   };
 
   const googleSignIn = () => {
     setLoading(true);
-    console.log('Signing in with Google');
+    //console.log('Signing in with Google');
      return signInWithPopup(auth, googleProvider);
 
   };
 
   const logOut = () => {
     setLoading(true);
-    console.log('Logging out');
+    //console.log('Logging out');
      return signOut(auth);
  
   };
 
   const updateUserProfile = (name, photoURL) => {
-    console.log('Updating profile:', name, photoURL);
+    //console.log('Updating profile:', name, photoURL);
     return updateProfile(auth.currentUser, {
       displayName: name,
       photoURL: photoURL,
@@ -65,7 +65,7 @@ const AuthProvider = ({ children }) => {
   };
 
   const passwordReset = (email) => {
-    console.log('Sending password reset to:', email);
+   // console.log('Sending password reset to:', email);
      return sendPasswordResetEmail(auth, email);
 
   };

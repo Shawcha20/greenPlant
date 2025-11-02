@@ -19,7 +19,7 @@ export default function PlantDetails() {
 
   const handleBookingSubmit = (e) => {
     e.preventDefault();
-    console.log('Booking submitted for:', e.target.name.value);
+   // console.log('Booking submitted for:', e.target.name.value);
     toast.success('Consultation booked successfully!');
     e.target.reset();
   };
